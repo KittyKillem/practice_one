@@ -4,9 +4,27 @@
 
 
 h1 {
-  color: SeaGreen;
+    font-size: 100px;
+    color: khaki;
+    font-weight: bold;
+    background-image: url("../images/pattern.jpeg");
+    text-align: center;
 }
 
+h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color:white;
+    background-color: mediumspringgreen;
+}
+
+#frames {
+    background-color: lightcoral;
+}
+
+#paint {
+    background-color: skyblue;
+}
 
 p, 
 li {
@@ -15,5 +33,6 @@ li {
 
 
 a {
-  text-decoration: none;
+  font-weight: bold;
+  color: blue;
 }
